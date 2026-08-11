@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mother's Day Lucky Ticket 💗</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Kanit:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Kanit', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #fff 0 5%, transparent 6%),
+        radial-gradient(circle at 80% 15%, #fff 0 4%, transparent 5%),
+        linear-gradient(135deg, #fff4f8, #ffd9e7, #fcebf3);
+
+    overflow-x: hidden;
+}
+
+/* หัวใจลอย */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    opacity: 0.6;
+    animation: floatHeart 6s linear infinite;
+    pointer-events: none;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(3) {
+    left: 60%;
+    animation-delay: 4s;
+}
+
+.heart:nth-child(4) {
+    left: 85%;
+    animation-delay: 1s;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(30deg);
+        opacity: 0;
+    }
+}
+
+/* Container */
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+}
+
+/* Header */
+
+.small-title {
+    font-size: 14px;
+    color: #a8667e;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+h1 {
+    font-family: 'Itim', cursive;
+    font-size: 42px;
+    color: #a94f70;
+    margin: 0;
+}
+
+.subtitle {
+    color: #8d6876;
+    font-size: 15px;
+    margin-top: 3px;
+    margin-bottom: 22px;
+}
+
+/* Ticket */
+
+.ticket-wrapper {
+    perspective: 1000px;
+}
+
+.ticket {
+
+    position: relative;
+
+    background:
+        linear-gradient(135deg, #ffffff, #fff9fb);
+
+    border-radius: 24px;
+
+    padding: 32px 24px 30px;
+
+    box-shadow:
+        0 18px 45px rgba(155, 76, 105, 0.18);
+
+    border: 2px dashed #e5a5bc;
+
+    min-height: 310px;
+
+    transition: transform 0.4s ease;
+
+    overflow: hidden;
+}
+
+/* ticket circles */
+
+.ticket::before,
+.ticket::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 34px;
+    height: 34px;
+
+    background: #ffdce9;
+
+    border-radius: 50%;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+}
+
+.ticket::before {
+    left: -19px;
+}
+
+.ticket::after {
+    right: -19px;
+}
+
+/* Decorative lines */
+
+.ticket-line {
+
+    width: 100%;
+
+    border-top: 1px dashed #e8b7c8;
+
+    margin: 18px 0;
+}
+
+/* Ticket number */
+
+.ticket-number {
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: #b47b8e;
+
+    margin-bottom: 8px;
+}
+
+/* Icon */
+
+.icon {
+
+    font-size: 64px;
+
+    line-height: 1;
+
+    margin: 8px 0 14px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Title */
+
+.ticket-title {
+
+    font-family: 'Itim', cursive;
+
+    font-size: 29px;
+
+    color: #a34e70;
+
+    margin-bottom: 8px;
+}
+
+/* Text */
+
+.ticket-text {
+
+    font-size: 16px;
+
+    color: #65515a;
+
+    line-height: 1.65;
+
+    min-height: 55px;
+
+    padding: 0 5px;
+}
+
+/* Salt ticket */
+
+.ticket.salt {
+
+    background:
+        linear-gradient(135deg, #fff, #f8f8f8);
+
+    border-color: #bcbcbc;
+}
+
+.ticket.salt .ticket-title {
+
+    color: #666;
+}
+
+.ticket.salt .ticket-text {
+
+    color: #666;
+}
+
+/* Button */
+
+button {
+
+    margin-top: 24px;
+
+    border: none;
+
+    padding: 15px 35px;
+
+    border-radius: 50px;
+
+    font-family: 'Kanit', sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    color: white;
+
+    background:
+        linear-gradient(135deg, #e994b3, #c85f88);
+
+    box-shadow:
+        0 9px 22px rgba(190, 83, 123, 0.28);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(190, 83, 123, 0.35);
+}
+
+button:active {
+
+    transform: scale(0.95);
+}
+
+/* Shuffle animation */
+
+.shuffling {
+
+    animation: shake 0.12s infinite;
+}
+
+@keyframes shake {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(1deg);
+    }
+
+    50% {
+        transform: rotate(0deg);
+    }
+
+    75% {
+        transform: rotate(-1deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/* Reveal animation */
+
+.reveal {
+
+    animation: reveal 0.65s ease;
+}
+
+@keyframes reveal {
+
+    0% {
+
+        transform:
+            scale(0.85)
+            rotateY(90deg);
+
+        opacity: 0;
+    }
+
+    60% {
+
+        transform:
+            scale(1.04)
+            rotateY(-8deg);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            scale(1)
+            rotateY(0deg);
+    }
+}
+
+/* Footer */
+
+.footer {
+
+    margin-top: 18px;
+
+    font-size: 12px;
+
+    color: #a98290;
+}
+
+/* Sparkle */
+
+.sparkle {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    font-size: 22px;
+
+    animation: sparkle 1s ease forwards;
+}
+
+@keyframes sparkle {
+
+    0% {
+
+        transform:
+            scale(0)
+            translateY(0);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            scale(1.4)
+            translateY(-80px);
+
+        opacity: 0;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .ticket {
+        min-height: 300px;
+        padding: 28px 20px;
+    }
+
+    .icon {
+        font-size: 58px;
+    }
+
+    .ticket-title {
+        font-size: 27px;
+    }
+
+    .ticket-text {
+        font-size: 15px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- หัวใจลอย -->
+
+<div class="heart">♡</div>
+<div class="heart">♥</div>
+<div class="heart">♡</div>
+<div class="heart">♥</div>
+
+
+<div class="container">
+
+    <div class="small-title">
+        MOTHER'S DAY SPECIAL
+    </div>
+
+    <h1>🎟️ Lucky Ticket</h1>
+
+    <div class="subtitle">
+        ตั๋วสุ่มสำหรับคุณแม่ 💗
+    </div>
+
+
+    <div class="ticket-wrapper">
+
+        <div class="ticket" id="ticket">
+
+            <div class="ticket-number" id="ticketNumber">
+                TICKET NO. 000
+            </div>
+
+            <div class="icon" id="icon">
+                🎁
+            </div>
+
+            <div class="ticket-title" id="title">
+                พร้อมหรือยัง?
+            </div>
+
+            <div class="ticket-line"></div>
+
+            <div class="ticket-text" id="text">
+                กดปุ่มด้านล่างเพื่อดูว่า
+                วันนี้คุณแม่จะสุ่มได้อะไร ✨
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <button id="shuffleButton" onclick="randomTicket()">
+        🎰 สุ่มตั๋ว
+    </button>
+
+
+    <div class="footer">
+        สุ่มได้แล้วแคปส่งมาด้วยนะ ไม่งั้นหมดสิทธิ์ 😂
+    </div>
+
+</div>
+
+
+<script>
+
+/* =========================================
+   รายการตั๋วทั้งหมด
+========================================= */
+
+const tickets = [
+
+    /* ===== รางวัลจริง ===== */
+
+    {
+        icon: "💆‍♀️",
+        title: "นวด 1 ชั่วโมง",
+        text: "คุณแม่ได้รับสิทธิ์นวด 1 ชั่วโมง 💗 ใช้เมื่อไหร่ก็ได้ตามสะดวก",
+        type: "win"
+    },
+
+    {
+        icon: "💇‍♀️",
+        title: "ถอนหงอก 1 ชั่วโมง",
+        text: "วันนี้ลูกขออาสาเป็นช่างถอนหงอกประจำบ้านให้ 1 ชั่วโมง 😂",
+        type: "win"
+    },
+
+    {
+        icon: "🧹",
+        title: "แม่พักได้เลย!",
+        text: "วันนี้แม่ไม่ต้องทำงานบ้านที่ลูกจัดการเองได้ 1 วัน",
+        type: "win"
+    },
+
+    {
+        icon: "☕",
+        title: "เครื่องดื่ม 1 แก้ว",
+        text: "อยากดื่มอะไรบอกมา เดี๋ยวลูกจัดให้ 1 แก้ว 💕",
+        type: "win"
+    },
+
+    {
+        icon: "🤗",
+        title: "กอดฟรี 3 ครั้ง",
+        text: "คูปองกอดแม่ 3 ครั้ง ใช้ได้ทันที ไม่มีหมดอายุ",
+        type: "win"
+    },
+
+    {
+        icon: "📺",
+        title: "แม่เลือกหนัง!",
+        text: "วันนี้แม่มีสิทธิ์เลือกหนังหรือรายการที่อยากดู 1 เรื่อง ลูกห้ามบ่น",
+        type: "win"
+    },
+
+    {
+        icon: "🍽️",
+        title: "มื้อพิเศษ",
+        text: "ลูกจะจัดมื้ออาหารให้แม่ 1 มื้อ ตามที่แม่อยากกิน",
+        type: "win"
+    },
+
+    {
+        icon: "🫶",
+        title: "เวลาของแม่",
+        text: "ลูกจะอยู่เป็นเพื่อนแม่และทำกิจกรรมที่แม่อยากทำด้วยกัน",
+        type: "win"
+    },
+
+    {
+        icon: "🗣️",
+        title: "ตั๋วฟังแม่บ่น",
+        text: "แม่มีสิทธิ์บ่นได้ 30 นาที ลูกมีหน้าที่ฟังอย่างเดียว 😂",
+        type: "win"
+    },
+
+    {
+        icon: "👑",
+        title: "แม่ถูกเสมอ!",
+        text: "สิทธิ์พิเศษ: แม่ถูกเสมอ 1 วัน ลูกไม่มีสิทธิ์เถียง",
+        type: "win"
+    },
+
+
+    /* ===== ตั๋วกวน ===== */
+
+    {
+        icon: "📢",
+        title: "สิทธิ์บ่นลูก",
+        text: "แม่ได้รับสิทธิ์บ่นลูกฟรี 30 นาที ลูกห้ามเถียง!",
+        type: "fun"
+    },
+
+    {
+        icon: "🫡",
+        title: "ตั๋วทาสรับใช้",
+        text: "แม่เรียกเมื่อไหร่ ลูกต้องขานรับว่า 'ค่ะคุณแม่!' 😂",
+        type: "fun"
+    },
+
+    {
+        icon: "🥹",
+        title: "ตั๋วลูกสำนึกผิด",
+        text: "ลูกขอโทษค่ะ × 5 รอบ สำหรับทุกเรื่องที่แม่คิดออก",
+        type: "fun"
+    },
+
+    {
+        icon: "📸",
+        title: "ตั๋วถ่ายรูป",
+        text: "แม่อยากถ่ายรูปเมื่อไหร่ ลูกห้ามบอกว่า 'ไม่เอาแล้ว'",
+        type: "fun"
+    },
+
+    {
+        icon: "🐱",
+        title: "โยนความผิดให้แมว",
+        text: "วันนี้ลูกสามารถโทษแมวแทนตัวเองได้ 1 ครั้ง 😂",
+        type: "fun"
+    },
+
+    {
+        icon: "🧠",
+        title: "ตั๋วความจำเสื่อม",
+        text: "ถ้าแม่ใช้ให้ทำอะไรแล้วลูกลืม... ถือว่าเป็นเอฟเฟกต์ของตั๋ว",
+        type: "fun"
+    },
+
+    {
+        icon: "👀",
+        title: "แม่กำลังมองอะไร?",
+        text: "ไม่มีอะไรหรอก... แต่ลูกจะทำตัวดีไว้ก่อน 👀",
+        type: "fun"
+    },
+
+
+    /* ===== ตั๋วเกลือ ===== */
+
+    {
+        icon: "🧂",
+        title: "เกลือมาก!",
+        text: "เสียใจด้วย... ตั๋วนี้ไม่มีรางวัล 😂 กรุณาสุ่มใหม่!",
+        type: "salt"
+    },
+
+    {
+        icon: "🧂",
+        title: "เกลือระดับพรีเมียม",
+        text: "ลงทุนกดมาแล้ว แต่ไม่ได้อะไรเลย... สุ่มใหม่จ้า 🥲",
+        type: "salt"
+    },
+
+    {
+        icon: "🥲",
+        title: "เกือบได้แล้วเชียว",
+        text: "เกือบจริง ๆ ... แต่ไม่ใช่ใบนี้ สุ่มใหม่!",
+        type: "salt"
+    },
+
+    {
+        icon: "🎰",
+        title: "โชคยังไม่เข้าข้าง",
+        text: "ระบบแจ้งว่าแม่ต้องกดอีกครั้งเพื่อความยุติธรรม 😂",
+        type: "salt"
+    },
+
+    {
+        icon: "🫠",
+        title: "ขอแสดงความเสียใจ",
+        text: "รางวัลของคุณคือ... การสุ่มใหม่อีกครั้ง!",
+        type: "salt"
+    },
+
+    {
+        icon: "🎟️",
+        title: "ตั๋วหลอก!",
+        text: "โดนแล้ว 555 ไม่มีอะไรทั้งนั้น สุ่มใหม่เลยแม่ 😂",
+        type: "salt"
+    },
+
+    {
+        icon: "🧂",
+        title: "วันนี้ดวงเค็ม",
+        text: "ความหวังอยู่ตรงหน้า แต่เกลืออยู่ในมือ... สุ่มใหม่!",
+        type: "salt"
+    }
+
+];
+
+
+/* =========================================
+   ฟังก์ชันสุ่ม
+========================================= */
+
+function randomTicket() {
+
+    const ticket = document.getElementById("ticket");
+
+    const button = document.getElementById("shuffleButton");
+
+    const icon = document.getElementById("icon");
+
+    const title = document.getElementById("title");
+
+    const text = document.getElementById("text");
+
+    const number = document.getElementById("ticketNumber");
+
+
+    /* ป้องกันการกดรัว */
+
+    button.disabled = true;
+
+    button.textContent = "🎰 กำลังสุ่ม...";
+
+
+    /* Animation */
+
+    ticket.classList.remove("reveal");
+
+    ticket.classList.add("shuffling");
+
+
+    /* เปลี่ยนเลขแบบสุ่มระหว่างรอ */
+
+    let count = 0;
+
+    const interval = setInterval(() => {
+
+        const fake =
+            Math.floor(
+                Math.random() * tickets.length
+            ) + 1;
+
+        number.textContent =
+            "TICKET NO. " +
+            String(fake).padStart(3, "0");
+
+        count++;
+
+    }, 80);
+
+
+    /* รอให้ animation จบ */
+
+    setTimeout(() => {
+
+        clearInterval(interval);
+
+
+        const randomIndex =
+            Math.floor(
+                Math.random() * tickets.length
+            );
+
+
+        const selected =
+            tickets[randomIndex];
+
+
+        /* ข้อมูลตั๋ว */
+
+        icon.textContent =
+            selected.icon;
+
+        title.textContent =
+            selected.title;
+
+        text.textContent =
+            selected.text;
+
+
+        number.textContent =
+            "TICKET NO. " +
+            String(randomIndex + 1).padStart(3, "0");
+
+
+        /* เปลี่ยนสีตั๋ว */
+
+        ticket.classList.remove("salt");
+
+        if (selected.type === "salt") {
+
+            ticket.classList.add("salt");
+
+        }
+
+
+        /* Animation เปิดตั๋ว */
+
+        ticket.classList.remove("shuffling");
+
+        void ticket.offsetWidth;
+
+        ticket.classList.add("reveal");
+
+
+        /* เปลี่ยนปุ่ม */
+
+        if (selected.type === "salt") {
+
+            button.textContent =
+                "🧂 สุ่มใหม่";
+
+        } else {
+
+            button.textContent =
+                "🎰 สุ่มอีกครั้ง";
+
+        }
+
+
+        button.disabled = false;
+
+
+        /* เอฟเฟกต์ */
+
+        createSparkles();
+
+    }, 1300);
+
+}
+
+
+/* =========================================
+   Sparkles
+========================================= */
+
+function createSparkles() {
+
+    const symbols = [
+        "✨",
+        "💗",
+        "♡",
+        "🌸"
+    ];
+
+
+    for (let i = 0; i < 10; i++) {
+
+        const sparkle =
+            document.createElement("div");
+
+        sparkle.className =
+            "sparkle";
+
+        sparkle.textContent =
+            symbols[
+                Math.floor(
+                    Math.random() *
+                    symbols.length
+                )
+            ];
+
+
+        sparkle.style.left =
+            (35 + Math.random() * 30) + "%";
+
+        sparkle.style.top =
+            (45 + Math.random() * 15) + "%";
+
+
+        document.body.appendChild(
+            sparkle
+        );
+
+
+        setTimeout(() => {
+
+            sparkle.remove();
+
+        }, 1000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+```
